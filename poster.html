@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Doppio poster</title>
+<style>
+  /* Outfit, the logo's face, bundled locally (OFL) so the render is
+     deterministic with no network dependency at screenshot time. */
+  @font-face { font-family: 'Outfit'; font-style: normal; font-weight: 100 900; font-display: swap; src: url(./outfit.woff2) format('woff2'); }
+  /* Tokens: Doppio's own brand colours only. Cream background keeps the logo
+     in its original colours (no recolour needed on light). */
+  :root {
+    --cream: #F3EEE9;
+    --plum: #3B2C56;
+    --coral: #F0664A;
+    --peach: #F4A47E;
+    --white: #FFFFFF;
+    --muted: #7A6E8A;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    font-family: 'Outfit', sans-serif;
+    background: var(--cream);
+    color: var(--plum);
+    padding: 64px 64px 56px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  svg text { font-family: 'Outfit', sans-serif; }
+  h1 {
+    font-size: 92px;
+    line-height: 1.04;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+  }
+  h1 .accent { color: var(--coral); }
+  .sub {
+    margin-top: 22px;
+    font-size: 30px;
+    line-height: 1.35;
+    font-weight: 400;
+    color: var(--plum);
+  }
+  .card {
+    margin-top: 40px;
+    background: var(--white);
+    border-radius: 20px;
+    padding: 38px 40px 34px;
+    box-shadow: 0 14px 34px rgba(59, 44, 86, 0.14);
+  }
+  .card-label {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--coral);
+    margin-bottom: 22px;
+  }
+  .line { display: flex; gap: 18px; margin-bottom: 24px; }
+  .line:last-of-type { margin-bottom: 0; }
+  .time {
+    flex: 0 0 74px;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--muted);
+    padding-top: 4px;
+  }
+  .who {
+    flex: 0 0 118px;
+    font-size: 24px;
+    font-weight: 700;
+    padding-top: 2px;
+  }
+  .who.s1 { color: var(--plum); }
+  .who.s2 { color: var(--coral); }
+  .said { font-size: 27px; line-height: 1.42; font-weight: 400; }
+  .tag {
+    display: inline-block;
+    font-size: 19px;
+    font-weight: 600;
+    color: var(--coral);
+    border: 1.5px solid var(--coral);
+    border-radius: 999px;
+    padding: 2px 12px;
+    margin-left: 10px;
+    vertical-align: 3px;
+  }
+  .card-foot {
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1.5px solid #EDE6DD;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--plum);
+  }
+  .card-foot span { color: var(--coral); }
+  .bottom {
+    margin-top: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .bottom .logo { width: 320px; height: auto; display: block; }
+  .bottom .free { text-align: right; }
+  .bottom .free .a { font-size: 27px; font-weight: 700; }
+  .bottom .free .b { font-size: 27px; font-weight: 600; color: var(--coral); margin-top: 4px; }
+</style>
+</head>
+<body>
+  <h1>Your meeting notes<br>write <span class="accent">themselves.</span></h1>
+  <p class="sub">In 60+ languages. No bot ever joins. Audio never stored.</p>
+
+  <div class="card">
+    <p class="card-label">Live transcript</p>
+    <div class="line">
+      <span class="time">00:12</span>
+      <span class="who s1">Speaker 1</span>
+      <span class="said">Let&rsquo;s move the launch to Friday.</span>
+    </div>
+    <div class="line">
+      <span class="time">00:18</span>
+      <span class="who s2">Speaker 2</span>
+      <span class="said">আমি শুক্রবারের মধ্যে শেষ করব<span class="tag">Bangla</span></span>
+    </div>
+    <div class="line">
+      <span class="time">00:24</span>
+      <span class="who s1">Speaker 1</span>
+      <span class="said">Done. Send the summary when we hang up.</span>
+    </div>
+    <p class="card-foot">Summary and action items, <span>right after the meeting.</span></p>
+  </div>
+
+  <div class="bottom">
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 100" role="img" aria-label="Doppio logo"><defs><clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath></defs><circle cx="42" cy="46" r="26" fill="#3B2C56"/><circle cx="62" cy="58" r="22" fill="#F0664A"/><circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y)"/><text x="100" y="68" font-family="Outfit, sans-serif" font-weight="700" font-size="50" fill="#3B2C56">Dop<tspan fill="#F0664A">p</tspan>io</text></svg>
+    <div class="free">
+      <p class="a">Free: 2 hours a month, no card.</p>
+      <p class="b">heydoppio.com</p>
+    </div>
+  </div>
+</body>
+</html>
